@@ -1,0 +1,363 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+    <meta name="description"
+        content="Interactive introduction to Computer Engineering and Information Technology at Technological University (Hmawbi).">
+    <title>CEIT | Major_Intro</title>
+    <link rel="stylesheet" href="assets/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+
+</head>
+
+<body>
+    <header class="topbar">
+        <a class="brand" href="#home"><span class="brandmark">CEIT</span><span>TU<b>(Toungoo)</b></span>
+            <button id="langBtn" class="lang" aria-label="Toggle language">မြန်မာ</button>
+        </a>
+
+        <button id="menuToggle" class="menu-toggle" aria-label="Toggle menu">☰</button>
+
+        <nav id="mainNav">
+            <a href="#presentation" class="nav-highlight">Presentation</a>
+            <a href="#journey">Curriculum</a>
+            <!-- <a href="#fields">Fields</a> -->
+            <a href="#projects">Projects</a>
+            <a href="#careers">Careers</a>
+        </nav>
+    </header>
+
+    <main>
+        <!-- HERO SECTION -->
+        <section class="hero" id="home">
+            <div class="hero-grid"></div>
+            <div class="hero-copy">
+                <h1 class="eyebrow">
+                    <span id="smileIcon" style="display: none;"><i class="fas fa-hand-peace"></i></span>
+                    <span id="headerText" data-en="Introduction to CEIT"
+                        data-mm="တကယ်စိတ်ဝင်စားရင် လာခဲ့နော်...">Introduction to CEIT</span>
+                </h1>
+                <div class="hero-stats">
+                    <div><b>5</b><span data-en="Years of study" data-mm="သင်ယူရမည့် နှစ်">Years of study</span></div>
+                    <div><b>10+</b><span data-en="Tech fields" data-mm="နည်းပညာနယ်ပယ်များ">Tech fields</span></div>
+                </div>
+            </div>
+            <div class="orbital" aria-hidden="true">
+                <div class="orbit o1"></div>
+                <div class="orbit o2"></div>
+                <div class="core">CEIT<span></span></div>
+                <div class="node n1"><strong>Programming</strong></div>
+                <div class="node n2"><strong>Data Analysis</strong></div>
+                <div class="node n3"><strong>Network</strong></div>
+                <div class="node n4"><strong>AI</strong></div>
+                <div class="node n5"><strong>Cyber Security</strong></div>
+                <div class="node n6"><strong>IoT</strong></div>
+                <div class="node n7"><strong>Image Processing</strong></div>
+                <div class="node n8"><strong>Database</strong></div>
+            </div>
+        </section>
+
+        <!-- PRESENTATION SECTION -->
+        <section class="section presentation-section" id="presentation">
+            <p class="eyebrow"></p>
+            <div class="presentation-container">
+                <div class="slide-viewer">
+                    <div class="slide-content" id="slideContent">
+                        <!-- Slides JS -->
+                    </div>
+                    <div class="slide-controls">
+                        <button id="prevSlide" class="btn-icon">◀</button>
+                        <span id="slideCounter">1 / 6</span>
+                        <button id="nextSlide" class="btn-icon">▶</button>
+                        <button id="fullScreenBtn" class="btn-icon">⛶ Fullscreen</button>
+                    </div>
+                </div>
+
+                <div class="slide-sidebar">
+                    <h3>Menu</h3>
+                    <ul id="slideMenu">
+                        <!-- Menu JS -->
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+
+        <!-- CURRICULUM SECTION -->
+        <section class="section curriculum" id="journey">
+            <p class="eyebrow">YOUR LEARNING JOURNEY</p>
+            <h2 data-en="Fifth years. From foundations to innovation." data-mm="ငါးနှစ်တာ သင်ယူမှုခရီး"></h2>
+            <div class="timeline">
+                <article class="year frame-card">
+                    <div class="yearno">Y1</div>
+                    <div>
+                        <h3>ICT Engineering Fundamentals</h3>
+                        <p>Engineering Mathematics, Physics, Chemistry, Engineering Drawing, <b
+                                style="color:rgb(219, 49, 7)">Introduction to Computer
+                                Systems, C Programming,</style></b> Workshop, English and Myanmar.</p><small>Understand
+                            the foundations ICT.</small>
+                    </div>
+                </article>
+                <article class="year frame-card">
+                    <div class="yearno">Y2</div>
+                    <div>
+                        <h3>Core Building Blocks</h3>
+                        <p><b style="color:rgb(219, 49, 7)">C++ Programming, Digital Electronics, Basic Electricity &
+                                Electronics, Data Structure, DBMS, Data Communications,</b> Mechanics, English and
+                            Engineering Mathematics.</b></p><small>Learn to program, design logic and connect
+                            systems.</small>
+                    </div>
+                </article>
+                <article class="year frame-card">
+                    <div class="yearno">Y3</div>
+                    <div>
+                        <h3>Software & data</h3>
+                        <p><b style="color: rgb(219, 49, 7);">Computer Organization and Design, Operating System,
+                                Software Engineering, Networking Fundamentals, Security, Artificial Intelligence, Signal
+                                Systems, Professional Practice in IT, </b>Engineering Mathematics</p><small>Build
+                            applications and manage
+                            information.</small>
+                    </div>
+                </article>
+                <article class="year frame-card">
+                    <div class="yearno">Y4</div>
+                    <div>
+                        <h3>Advanced systems</h3>
+                        <p><b style="color:rgb(219, 49, 7)">Humanities and Social Sciences, Embedded Systems, Wireless,
+                                Image Processing, Business IT, Cryptography_Blockchain, Cloud Computing, Project Management, Big Data </b> Engineering Mathematics </p>
+                        <small>Understand the systems that
+                            support computing.</small>
+                    </div>
+                </article>
+                <article class="year frame-card">
+                    <div class="yearno">Y5</div>
+                    <div>
+                        <h3>Advanced technology</h3>
+                        <p><b style="color:rgb(219, 49, 7)">IT Law and Regulations, Research Methodology, Integrated Design Project</b> </p><small>Combine knowledge to design a
+                            working solution.</small>
+                    </div>
+                </article>
+            </div>
+            <a class="source-link" href="https://www.tutoungoo.edu.mm/?page_id=2157" target="_blank"
+                rel="noopener"><u>View
+                    official CEIT page for curriculum programme ↗</u></a>
+        </section>
+
+
+        <!-- PROJECTS SECTION -->
+        <section class="section project" id="projects">
+            <p class="eyebrow">LEARN BY MAKING & ACTIVITIES</p>
+
+            <!-- 4 Grid Project Gallery -->
+            <div class="project-gallery">
+                <div class="gallery-item frame-card">
+                    <img src="assets/images/seminar_1.jpg" alt="Smart Campus"
+                        onerror="this.src='+1https://via.placeholder.com/400x300?text=Project+1'">
+                    <div class="gallery-overlay">
+                        <h3>Seminar</h3>
+                    </div>
+                </div>
+                <div class="gallery-item frame-card">
+                    <img src="assets/images/seminar_2.jpg" alt="AI Chatbot"
+                        onerror="this.src='https://via.placeholder.com/400x300?text=Project+2'">
+                    <div class="gallery-overlay">
+                        <h3>English Essay Award</h3>
+                    </div>
+                </div>
+                <div class="gallery-item frame-card">
+                    <img src="assets/images/seminar_3.jpg" alt="AI Chatbot"
+                        onerror="this.src='https://via.placeholder.com/400x300?text=Project+2'">
+                    <div class="gallery-overlay">
+                        <h3>Seminar</h3>
+                    </div>
+                </div>
+                <div class="gallery-item frame-card">
+                    <img src="assets/images/sport_1.jpg" alt="E-Commerce App"
+                        onerror="this.src='https://via.placeholder.com/400x300?text=Project+3'">
+                    <div class="gallery-overlay">
+                        <h3>Sports Event [Men]</h3>
+                    </div>
+                </div>
+                <div class="gallery-item frame-card">
+                    <img src="assets/images/sport_2.jpg" alt="Network Security"
+                        onerror="this.src='https://via.placeholder.com/400x300?text=Project+4'">
+                    <div class="gallery-overlay">
+                        <<h3>Sports Event [Women]</h3>
+                    </div>
+                </div>
+                <div class="gallery-item frame-card">
+                    <img src="assets/images/sport_3.jpg" alt="Network Security"
+                        onerror="this.src='https://via.placeholder.com/400x300?text=Project+4'">
+                    <div class="gallery-overlay">
+                        <<h3>Sports Event [Badminton]</h3>
+                    </div>
+                </div>
+                <div class="gallery-item frame-card">
+                    <img src="assets/images/teacher_1.jpg" alt="Network Security"
+                        onerror="this.src='https://via.placeholder.com/400x300?text=Project+4'">
+                    <div class="gallery-overlay">
+                        <<h3>Teacher Appreciation</h3>
+                    </div>
+                </div>
+                <div class="gallery-item frame-card">
+                    <img src="assets/images/teacher_2.jpg" alt="Network Security"
+                        onerror="this.src='https://via.placeholder.com/400x300?text=Project+4'">
+                    <div class="gallery-overlay">
+                        <<h3>Teacher Appreciation</h3>
+                    </div>
+                </div>
+                <div class="gallery-item frame-card">
+                    <img src="assets/images/trip_1.jpg" alt="Network Security"
+                        onerror="this.src='https://via.placeholder.com/400x300?text=Project+4'">
+                    <div class="gallery-overlay">
+                        <<h3>Field Trip [MWD]</h3>
+                    </div>
+                </div>
+                <div class="gallery-item frame-card">
+                    <img src="assets/images/trip_2.jpg" alt="Network Security"
+                        onerror="this.src='https://via.placeholder.com/400x300?text=Project+4'">
+                    <div class="gallery-overlay">
+                        <<h3>Field Trip [MWD]</h3>
+                    </div>
+                </div>
+            </div>
+
+
+            <!-- Video Showcase Section (New) -->
+            <div class="video-showcase" style="margin-top: 50px;">
+                <p class="eyebrow" data-en="PROJECT HIGHLIGHTS" data-mm="Projects">PROJECT HIGHLIGHTS</p>
+                <h2 data-en="Project Highlights" data-mm="Projects"></h2>
+
+                <div class="video-grid-container">
+                    <!-- Video 1 -->
+                    <div class="video-card frame-card">
+                        <video controls poster="assets/images/seminar_1.jpg">
+                            <source src="assets/video/video1.mp4" type="video/mp4">
+                            Your browser does not support the video tag.
+                        </video>
+                        <div class="video-info">
+                            <h3>Project Title 1</h3>
+                        </div>
+                    </div>
+
+                    <!-- Video 2 -->
+                    <div class="video-card frame-card">
+                        <video controls poster="assets/images/seminar_2.jpg">
+                            <source src="assets/video/video2.mp4" type="video/mp4">
+                            Your browser does not support the video tag.
+                        </video>
+                        <div class="video-info">
+                            <h3>Project Title 2</h3>
+                        </div>
+                    </div>
+
+                    <!-- Video 3 -->
+                    <div class="video-card frame-card">
+                        <video controls poster="assets/images/seminar_3.jpg">
+                            <source src="assets/video/video3.mp4" type="video/mp4">
+                            Your browser does not support the video tag.
+                        </video>
+                        <div class="video-info">
+                            <h3>Project Title 3</h3>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CAREERS SECTION -->
+        <section class="section" id="careers">
+            <p class="eyebrow">CAREER PATHWAYS</p>
+            <h2 data-en="Follow your curiosity" data-mm="ရွေးချယ်စရာ လမ်းကြောင်းများ"></h2>
+            <div class="career-grid">
+                <div class="frame-card">
+                    <i class="fas fa-laptop-code"></i>
+                    <b>Software Developer</b>
+                </div>
+                <div class="frame-card">
+                    <i class="fas fa-network-wired"></i>
+                    <b>Network Engineer</b>
+                </div>
+                <div class="frame-card">
+                    <i class="fas fa-shield-alt"></i>
+                    <b>Cybersecurity Specialist</b>
+                </div>
+                <div class="frame-card">
+                    <i class="fas fa-chart-line"></i>
+                    <b>Data Scientist</b>
+                </div>
+                <div class="frame-card">
+                    <i class="fas fa-database"></i>
+                    <b>Database Administrator</b>
+                </div>
+                <div class="frame-card">
+                    <i class="fas fa-user-tie"></i>
+                    <b>IT Director</b>
+                </div>
+                <div class="frame-card">
+                    <i class="fas fa-cloud"></i>
+                    <b>Cloud System Engineer</b>
+                </div>
+                <div class="frame-card">
+                    <i class="fas fa-cogs"></i>
+                    <b>System Analyst</b>
+                </div>
+            </div>
+
+
+            <!-- Vimeo Video Section -->
+            <div class="media-box frame-card" style="margin-top: 40px;">
+                <div class="video-header">
+                    <div>
+                        <h3 data-en="Why Choose CEIT?" data-mm="ဘာ့ကြောင့် CEIT ကို ရွေးချယ်သင့်သလဲ?">Why Choose CEIT?
+                        </h3>
+                    </div>
+                </div>
+
+                <div
+                    style="padding: 56.25% 0 0 0; position: relative; border-radius: 8px; overflow: hidden; border: 1px solid #333;">
+                    <iframe style="position: absolute; top: 0; left: 0; width: 100%; height: 100%;"
+                        title="Why Choose CEIT"
+                        src="https://player.vimeo.com/video/1145929174?badge=0&amp;autopause=0&amp;player_id=0&amp;app_id=58479&amp;autoplay=1&amp;loop=1"
+                        frameborder="0"
+                        allow="autoplay; fullscreen; picture-in-picture; clipboard-write; encrypted-media; web-share"
+                        referrerpolicy="strict-origin-when-cross-origin">
+                    </iframe>
+                </div>
+                <script src="https://player.vimeo.com/api/player.js"></script>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <!-- HTML -->
+        <span>© <span id="currentDate"></span> Technological University (Toungoo) </span>
+        <span><a href="https://www.tutoungoo.edu.mm/?page_id=2157" target="_blank" rel="noopener">Official
+                Department Page</a></span>
+    </footer>
+
+    <script src="assets/app.js"></script>
+
+    <!-- Image Popup Modal -->
+    <div id="imageModal" class="modal">
+        <span class="close-modal">&times;</span>
+        <img class="modal-content" id="modalImage">
+    </div>
+
+    <!-- Background Music -->
+    <audio id="bgMusic" loop preload="auto">
+        <source src="assets/music/tone.mp3" type="audio/mpeg">
+        Your browser does not support the audio element.
+    </audio>
+
+    <!-- Music Toggle -->
+    <button id="musicToggle"
+        style="position: fixed; bottom: 20px; right: 20px; z-index: 10000; background: #e67e22; color: white; border: none; padding: 10px 15px; border-radius: 50%; cursor: pointer; font-size: 1.2rem; box-shadow: 0 4px 10px rgba(0,0,0,0.5);">
+        <i class="fas fa-volume-up"></i>
+    </button>
+</body>
+
+</html>
