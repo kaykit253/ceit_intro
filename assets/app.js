@@ -6,8 +6,8 @@ document.addEventListener('DOMContentLoaded', () => {
     // ================= PRESENTATION LOGIC (Bilingual Data) =================
     const pptData = [
         { 
-            titleEn: "Welcome to CEIT", 
-            titleMm: "CEIT မှ ကြိုဆိုပါတယ်",
+            titleEn: "Warmly Welcome to CEIT", 
+            titleMm: "CEIT မှ နွေးထွေးစွာကြိုဆိုပါတယ်",
             descEn: "Department of Computer Engineering and Information Technology.<br><br>Ma Kay Zarchi Nwe,<br> VI Year.", 
             descMm: "ကွန်ပျူတာအင်ဂျင်နီယာနှင့် သတင်းအချက်အလက်နည်းပညာဌာန။<br><br> မကေဇာခြည်နွယ်, VI Year",
             listEn: [],
@@ -23,7 +23,7 @@ document.addEventListener('DOMContentLoaded', () => {
             listEn: [],
             listMm: [],
             icon: null,
-            image: "assets/images/ceit.jpg" 
+            image: "assets/images/ceit_2.jpeg" 
         },
         { 
             titleEn: "Fields of Lives", 
@@ -36,41 +36,56 @@ document.addEventListener('DOMContentLoaded', () => {
             images: ["assets/images/ceit_daily_live.jpg", "assets/images/communication.jpg", "assets/images/document.jpg"]
         },
         { 
+            titleEn: "Vision & Mission", 
+            titleMm: "မျှော်မှန်းချက်နှင့် ရည်မှန်းချက်",
+            descEn: `
+                <div class="vm-box">
+                    <strong>Vision:</strong> Nurture qualified IT professionals for national development.
+                </div>
+                <div class="vm-box">
+                    <strong>Mission:</strong> Produce confident IT leaders via theory & practical ICT training.
+                </div>
+            `, 
+            descMm: `
+                <div class="vm-box">
+                    <strong>Vision -</strong> နိုင်ငံတော်အတွက် အကျိုးပြုမည့် အရည်အချင်းပြည့်ဝသော IT ပညာရှင်များ မွေးထုတ်ရန်။
+                </div>
+                <div class="vm-box">
+                    <strong>Mission -</strong> Theory နှင့် Practical သင်ကြားမှုဖြင့် ယုံကြည်မှုရှိသော IT အင်ဂျင်နီယာများ မွေးထုတ်ရန်။
+                </div>
+            `,
+            listEn: [],
+            listMm: [],
+            icon: "fas fa-bullseye", 
+            image: null 
+        },
+        { 
             titleEn: "Offered Degrees", 
             titleMm: "ပေးအပ်သော ဘွဲ့များ",
             descEn: "", 
             descMm: "",
-            listEn: ["B.E (CEIT) <br>Bachelor of Engineering (CEIT)", "M.E (CEIT) - Master of Engineering (CEIT)"],
-            listMm: ["B.E (CEIT) <br>Bachelor of Engineering (CEIT)", "M.E (CEIT) - Master of Engineering (CEIT)"],
+            listEn: ["B.E (CEIT) <br>Bachelor of Engineering (CEIT)", "M.E (CEIT) <br>Master of Engineering (CEIT)"],
+            listMm: ["B.E (CEIT) <br>Bachelor of Engineering (CEIT)", "M.E (CEIT) <br>Master of Engineering (CEIT)"],
             icon: null,
-            image: "assets/images/degree.png"
-        },
-        { 
-            titleEn: "Career Pathways", 
-            titleMm: "အလုပ်အကိုင် လမ်းကြောင်းများ",
-            descEn: "Become a qualified IT Engineer:", 
-            descMm: "အရည်အချင်းပြည့်ဝသော IT Engineer တစ်ယောက် ဖြစ်လာရန် -",
-            listEn: ["Software Developer", "Network Engineer", "Graphic Designer", "AI Specialist", "Cybersecurity Analyst"],
-            listMm: ["Software Developer", "Network Engineer", "Graphic Designer", "AI Specialist", "Cybersecurity Analyst"],
-            icon: "",
-            image: null 
-        },
-        { 
-            titleEn: "Offered Degrees", 
-            titleMm: "ပေးအပ်သော ဘွဲ့များ",
-            descEn: "Department of Computer Engineering and Information Technology", 
-            descMm: "ကွန်ပျူတာအင်ဂျင်နီယာနှင့် သတင်းအချက်အလက်နည်းပညာဌာန",
-            listEn: ["BE(IT) - Bachelor of Engineering (IT)", "ME(IT) - Master of Engineering (IT)"],
-            listMm: ["BE(IT) - Bachelor of Engineering (IT)", "ME(IT) - Master of Engineering (IT)"],
-            icon: "",
-            image: null 
+            image: "assets/images/degree_1.jpeg"
         }
+        // { 
+        //     titleEn: "Career Pathways", 
+        //     titleMm: "အလုပ်အကိုင် လမ်းကြောင်းများ",
+        //     descEn: "", 
+        //     descMm: "",
+        //     listEn: ["Software Developer", "Network Engineer", "Graphic Designer", "AI Specialist", "Cybersecurity Analyst"],
+        //     listMm: ["Software Developer", "Network Engineer", "Graphic Designer", "AI Specialist", "Cybersecurity Analyst"],
+        //     icon: "",
+        //     image: null 
+        // }
     ];
 
     let currentSlideIndex = 0;
     const slideContent = document.getElementById('slideContent');
     const slideMenu = document.getElementById('slideMenu');
     const slideCounter = document.getElementById('slideCounter');
+    
 
             function renderSlide(index) {
         if (!slideContent) return; 
@@ -98,7 +113,7 @@ document.addEventListener('DOMContentLoaded', () => {
                 // popup click image
                 visualHTML = `<img src="${slide.image}" alt="${title}" class="slide-image-clickable">`;
             } else if (slide.icon) {
-                visualHTML = `<div class="slide-icon">${slide.icon}</div>`;
+                visualHTML = `<div class="slide-icon"><i class="${slide.icon}"></i></div>`;
             }
 
             let layoutHTML = '';
@@ -164,7 +179,7 @@ document.addEventListener('DOMContentLoaded', () => {
         updateSlideMenu();
         renderSlide(0);
 
-                const prevBtn = document.getElementById('prevSlide');
+        const prevBtn = document.getElementById('prevSlide');
         const nextBtn = document.getElementById('nextSlide');
         const fullscreenBtn = document.getElementById('fullScreenBtn');
         const slideViewer = document.querySelector('.slide-viewer'); // slide-viewer 
